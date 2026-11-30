@@ -1,8 +1,8 @@
 cask "netsense" do
-  version "2.1.1"
+  version "2.1.2"
   arch arm: "aarch64", intel: "x64"
-  sha256 arm: "f5855d275128c40abddf5e8451b89aa825d786a7ba04f60cc407de716901f32f",
-         intel: "617a20df0447af55dc1635838789eb37a8e792f438263d6a97b9ce7f9fa33323"
+  sha256 arm: "7604c5f229a3c0b7ce16bce0ee202284c987d412fbb939f2481343e54b7d6f16",
+         intel: "c48d53ac468f71860f23ce10c3f19bd0927df8e08347571b846217b6d4cdc783"
 
   url "https://github.com/imonior/netsense/releases/download/v#{version}/NetSense_#{version}_#{arch}.dmg"
   name "NetSense"
