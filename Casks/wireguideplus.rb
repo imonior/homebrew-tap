@@ -1,6 +1,6 @@
 cask "wireguideplus" do
-  version "3.3.3"
-  sha256 "3dae37a89e913f7b8d6c9fe2b849f10c3951b1611446f35899ef3bd576f9a082"
+  version "3.3.5"
+  sha256 "de7743fb64e04bf172d705c5ca0886956641b26151a73bcbc05b0a071469677b"
 
   url "https://github.com/imonior/wireguide-plus/releases/download/v#{version}/WireGuidePlus-#{version}-darwin-arm64.zip"
   name "WireGuide Plus"
